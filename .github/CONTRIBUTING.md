@@ -36,10 +36,9 @@ All team branches **must** follow this pattern:
 
 ### Team Names
 
-- `arm` - Arm team
-- `navigation` - Navigation team
+- `manipulator` - Arm team
+- `rover` - Rover team
 - `science` - Science team
 - `drone` - Drone team
-- `suspension` - Suspension team
 - `ground-control` - Ground Control team
 - `shared` - cross-team branch
