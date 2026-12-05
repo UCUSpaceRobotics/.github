@@ -36,9 +36,10 @@ All team branches **must** follow this pattern:
 - `legacy/` - Legacy branches
 ### Team Names
 
-- `manipulator` - Arm team
+- `manipulator` - Manipulator team
 - `rover` - Rover team
 - `science` - Science team
 - `drone` - Drone team
 - `ground-control` - Ground Control team
+- `test-team` - Test team
 - `shared` - cross-team branch
