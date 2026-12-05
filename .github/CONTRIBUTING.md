@@ -33,7 +33,7 @@ All team branches **must** follow this pattern:
 - `hotfix/` - Urgent fixes
 - `chore/` - Minor changes
 - `docs` - Documentation update
-
+- `legacy/` - Legacy branches
 ### Team Names
 
 - `manipulator` - Arm team
